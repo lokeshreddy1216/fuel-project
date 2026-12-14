@@ -1,0 +1,12 @@
+{
+  "name": "resqfuel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ResQFuel - Emergency Petrol Delivery System",
+  "scripts": {
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev"
+  }
+}

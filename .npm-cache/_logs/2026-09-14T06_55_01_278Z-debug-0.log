@@ -1,0 +1,21 @@
+0 verbose cli /usr/local/bin/node /usr/local/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@11.6.2
+2 info using node@v24.12.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/lokeshreddy/.npmrc
+5 silly config load:file:/usr/local/etc/npmrc
+6 verbose title npm exec modern-web-guidance@latest list
+7 verbose argv "exec" "--yes" "--" "modern-web-guidance@latest" "list"
+8 verbose logfile logs-max:10 dir:/Users/lokeshreddy/fuel/.npm-cache/_logs/2026-09-14T06_55_01_278Z-
+9 verbose logfile /Users/lokeshreddy/fuel/.npm-cache/_logs/2026-09-14T06_55_01_278Z-debug-0.log
+10 silly logfile done cleaning log files
+11 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+12 http fetch GET 200 https://registry.npmjs.org/modern-web-guidance 364ms (cache revalidated)
+13 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+14 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+15 verbose cwd /Users/lokeshreddy/fuel
+16 verbose os Darwin 25.6.0
+17 verbose node v24.12.0
+18 verbose npm  v11.6.2
+19 verbose exit 0
+20 info ok
